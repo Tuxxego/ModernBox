@@ -1,6 +1,8 @@
 # ModernBox
 A very cool mod for WorldBox.
 
+NOTE: ModernBox is no longer available on GameBanana and Steam and therefore will receive no more updates, this is meant for people making their own versions for whatever reason.
+
 > [!IMPORTANT]
 > **ModernBox has existed for over 3 years and has become one of the largest mods ever created for WorldBox.**
 >
